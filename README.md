@@ -9,11 +9,11 @@
 ### 🚀 Featured Projects
 
 | Project | Role | Description | Status |
-|---------|------|-------------|--------|
-| [yuque-ecosystem](https://yuque.github.io/yuque-ecosystem/) | Creator & Lead Maintainer | Yuque AI Ecosystem — Website, Plugins, Skills & Config | 🟢 Active |
-| [yuque-mcp](https://github.com/yuque/yuque-mcp-server) | Creator & Lead Maintainer | MCP server for Yuque API — 25 tools, stdio transport | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
-| [yuque-open-cli](https://github.com/yuque/yuque-open-cli) | Creator & Lead Maintainer | Yuque in the terminal — 26 commands, full OpenAPI surface | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
-| [mosaic-studio](https://chen201724.github.io/mosaic-studio/) | Author | Pixel art converter — 5 shapes, 4 palettes, GIF support | 🟢 Active |
+| :--- | :--- | :--- | :---: |
+| [yuque&#8209;ecosystem](https://yuque.github.io/yuque-ecosystem/) | Creator | Yuque AI Ecosystem — Website, Plugins, Skills & Config | 🟢&nbsp;Active |
+| [yuque&#8209;mcp](https://github.com/yuque/yuque-mcp-server) | Creator | MCP server for Yuque API — 25 tools, stdio transport | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
+| [yuque&#8209;open&#8209;cli](https://github.com/yuque/yuque-open-cli) | Creator | Terminal CLI for Yuque — 26 commands, full OpenAPI | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
+| [mosaic&#8209;studio](https://chen201724.github.io/mosaic-studio/) | Creator | Pixel art converter — 5 shapes, 4 palettes, GIF support | 🟢&nbsp;Active |
 
 📖 [语雀 + AI：从文档工具到你的第二大脑](https://www.yuque.com/yuque/ai/yuque-ai-ecosystem-final)
 
