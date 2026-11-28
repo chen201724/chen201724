@@ -24,7 +24,6 @@
   <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white" />
   <img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Leoric-000000?style=flat-square&logoColor=white" />
 </p>
 
 **Exploring**
@@ -34,7 +33,6 @@
   <img src="https://img.shields.io/badge/Agent_Skills-000000?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Context_Engineering-000000?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Eval_Harness-000000?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
 ### 📊 GitHub Stats
