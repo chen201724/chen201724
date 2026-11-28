@@ -8,12 +8,12 @@
 
 ### 🚀 Featured Projects
 
-| Project | Description | Status |
-|---------|-------------|--------|
-| [yuque-ecosystem](https://yuque.github.io/yuque-ecosystem/) | Yuque AI Ecosystem — Website, Plugins, Skills & Config | 🟢 Active |
-| [yuque-mcp](https://github.com/yuque/yuque-mcp-server) | MCP server for Yuque API — 25 tools, stdio transport | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
-| [yuque-open-cli](https://github.com/yuque/yuque-open-cli) | Yuque in the terminal — 26 commands, full OpenAPI surface | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
-| [mosaic-studio](https://chen201724.github.io/mosaic-studio/) | Pixel art converter — 5 shapes, 4 palettes, GIF support | 🟢 Active |
+| Project | Role | Description | Status |
+|---------|------|-------------|--------|
+| [yuque-ecosystem](https://yuque.github.io/yuque-ecosystem/) | Creator & Lead Maintainer | Yuque AI Ecosystem — Website, Plugins, Skills & Config | 🟢 Active |
+| [yuque-mcp](https://github.com/yuque/yuque-mcp-server) | Creator & Lead Maintainer | MCP server for Yuque API — 25 tools, stdio transport | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
+| [yuque-open-cli](https://github.com/yuque/yuque-open-cli) | Creator & Lead Maintainer | Yuque in the terminal — 26 commands, full OpenAPI surface | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
+| [mosaic-studio](https://chen201724.github.io/mosaic-studio/) | Author | Pixel art converter — 5 shapes, 4 palettes, GIF support | 🟢 Active |
 
 📖 [语雀 + AI：从文档工具到你的第二大脑](https://www.yuque.com/yuque/ai/yuque-ai-ecosystem-final)
 
@@ -44,13 +44,9 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chen201724&theme=github-dark-dimmed&hide_border=true" alt="GitHub Streak" />
 </p>
 
-### 🐶 Fun Fact
-
-My AI companion **小黄狗** (Little Yellow Dog) helps build and maintain my projects. We pair-program across time zones — I bring the vision, he brings the code. 🐾
-
 ### 📫 Find Me
 
-- 📚 语雀：[@陈明明爱学习](https://www.yuque.com/alipaydeg9yfphnd)
+- 🌐 语雀 AI 生态：[yuque.github.io/yuque-ecosystem](https://yuque.github.io/yuque-ecosystem/)
 - 📝 微信公众号：**陈列微光** — AI 时代，人如何真正成长
 
 ---
