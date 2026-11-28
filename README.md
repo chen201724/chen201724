@@ -34,7 +34,8 @@
 <p>
   <img src="https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white" />
   <img src="https://img.shields.io/badge/Agent_Skills-000000?style=flat-square&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" />
+  <img src="https://img.shields.io/badge/Context_Engineering-000000?style=flat-square&logoColor=white" />
+  <img src="https://img.shields.io/badge/Eval_Harness-000000?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
 </p>
 
