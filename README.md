@@ -15,8 +15,6 @@
 | [yuque&#8209;open&#8209;cli](https://github.com/yuque/yuque-open-cli) | Creator | Terminal CLI for Yuque — 26 commands, full OpenAPI | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
 | [mosaic&#8209;studio](https://chen201724.github.io/mosaic-studio/) | Creator | Pixel art converter — 5 shapes, 4 palettes, GIF support | 🟢&nbsp;Active |
 
-📖 [语雀 + AI：从文档工具到你的第二大脑](https://www.yuque.com/yuque/ai/yuque-ai-ecosystem-final)
-
 ### 🛠️ Tech Stack
 
 **Core**
@@ -44,11 +42,6 @@
 <p>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=chen201724&theme=github-dark-dimmed&hide_border=true" alt="GitHub Streak" />
 </p>
-
-### 📫 Find Me
-
-- 🌐 语雀 AI 生态：[yuque.github.io/yuque-ecosystem](https://yuque.github.io/yuque-ecosystem/)
-- 📝 微信公众号：**陈列微光** — AI 时代，人如何真正成长
 
 ---
 
