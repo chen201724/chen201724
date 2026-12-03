@@ -10,10 +10,10 @@
 
 | Project | Role | Description | Status |
 | :--- | :--- | :--- | :---: |
-| [yuque&#8209;ecosystem](https://yuque.github.io/yuque-ecosystem/) | Creator | Yuque AI Ecosystem — Website, Plugins, Skills & Config | 🟢&nbsp;Active |
-| [yuque&#8209;mcp](https://github.com/yuque/yuque-mcp-server) | Creator | MCP server for Yuque API — 25 tools, stdio transport | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
-| [yuque&#8209;open&#8209;cli](https://github.com/yuque/yuque-open-cli) | Creator | Terminal CLI for Yuque — 26 commands, full OpenAPI | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
-| [mosaic&#8209;studio](https://chen201724.github.io/mosaic-studio/) | Creator | Pixel art converter — 5 shapes, 4 palettes, GIF support | 🟢&nbsp;Active |
+| [yuque&#8209;mcp](https://github.com/yuque/yuque-mcp-server) | Creator | MCP server for reading and writing Yuque docs | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
+| [yuque&#8209;syntax&#8209;harbor](https://github.com/yuque/yuque-syntax-harbor) | Creator | Benchmark of rich-text document formats for AI agents | 🟢&nbsp;Active |
+| [yuque&#8209;open&#8209;cli](https://github.com/yuque/yuque-open-cli) | Creator | Scriptable CLI toolkit for the Yuque Open API | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
+| [yuque&#8209;ecosystem](https://yuque.github.io/yuque-ecosystem/) | Creator | Skills, plugins, and AI integrations for Yuque | 🟢&nbsp;Active |
 
 ### 🛠️ Tech Stack
 
@@ -33,12 +33,6 @@
   <img src="https://img.shields.io/badge/Agent_Skills-000000?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Context_Engineering-000000?style=flat-square&logoColor=white" />
   <img src="https://img.shields.io/badge/Eval_Harness-000000?style=flat-square&logoColor=white" />
-</p>
-
-### 📊 GitHub Stats
-
-<p>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=chen201724&theme=github-dark-dimmed&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
