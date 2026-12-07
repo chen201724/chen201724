@@ -12,7 +12,6 @@
 | :--- | :--- | :--- | :---: |
 | [yuque&#8209;mcp](https://github.com/yuque/yuque-mcp-server) | Creator | MCP server for reading and writing Yuque docs | [![npm](https://img.shields.io/npm/v/yuque-mcp?style=flat-square)](https://www.npmjs.com/package/yuque-mcp) |
 | [yuque&#8209;syntax&#8209;harbor](https://github.com/yuque/yuque-syntax-harbor) | Creator | Benchmark of rich-text document formats for AI agents | 🟢&nbsp;Active |
-| [yuque&#8209;open&#8209;cli](https://github.com/yuque/yuque-open-cli) | Creator | Scriptable CLI toolkit for the Yuque Open API | [![npm](https://img.shields.io/npm/v/yuque-open-cli?style=flat-square)](https://www.npmjs.com/package/yuque-open-cli) |
 | [yuque&#8209;ecosystem](https://yuque.github.io/yuque-ecosystem/) | Creator | Skills, plugins, and AI integrations for Yuque | 🟢&nbsp;Active |
 
 ### 🛠️ Tech Stack
